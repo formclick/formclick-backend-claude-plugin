@@ -1,0 +1,45 @@
+# Formclick Backend for Claude
+
+Give the HTML forms on your website a working backend, from Claude. [Formclick](https://www.formclick.io/html-forms) saves each submission and emails it to you. You keep your own form and design, and write no server code.
+
+You need a Formclick account. There is a free plan. You sign in through your browser, and there is no API key.
+
+## What it adds
+
+| Skill | Use it for |
+|---|---|
+| `/formclick-backend:connect-form` | Connect a form in your project, or add a new one |
+| `/formclick-backend:update-form-settings` | Change notification emails, the redirect, the success message or webhooks |
+| `/formclick-backend:check-submissions` | See what arrived, or find out why a submission is missing |
+
+Claude also uses these when your request matches, for example:
+
+- "My contact form does nothing when I submit it. Make it work."
+- "Send booking requests to studio@example.com and redirect people to /thanks."
+- "Did my waitlist form get any submissions today?"
+
+## Which Formclick plugin do I need?
+
+Use this one if you only want a backend for forms on your own website. Use **Formclick** if you also want to create shareable, chat and video forms. Both use the same connection, so you don't need both.
+
+## What it runs, sends and fetches
+
+- It connects to one service, the Formclick MCP server at `https://mcp.formclick.io/mcp`. That server works with your whole Formclick account, including other form types.
+- Sign-in happens at `app.formclick.io`. You choose read-only or full access. Connecting a form needs full access.
+- What you ask for, such as form names, fields and settings, is sent to Formclick. Forms and submissions you ask about are returned to Claude.
+- It has no scripts, hooks or background programs, and it collects no other data.
+- The connect skill edits files in your project when you ask for a form.
+
+Remove access at any time in Formclick under **Settings → API & MCP**. Your forms keep working.
+
+## Limits
+
+The MCP server is in beta. It cannot delete forms or submissions. File uploads, captcha and automatic replies depend on your plan and are set up in the Formclick dashboard.
+
+## Links
+
+[Documentation](https://docs.formclick.io/mcp) · [Privacy](https://www.formclick.io/privacy) · [Terms](https://www.formclick.io/terms) · [Support](https://www.formclick.io/contact)
+
+## License
+
+MIT
