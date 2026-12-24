@@ -27,6 +27,8 @@ Use this one if you only want a backend for forms on your own website. Use **For
 - It connects to one service, the Formclick MCP server at `https://mcp.formclick.io/mcp`. That server works with your whole Formclick account, including other form types.
 - Sign-in happens at `app.formclick.io`. You choose read-only or full access. Connecting a form needs full access.
 - What you ask for, such as form names, fields and settings, is sent to Formclick. Forms and submissions you ask about are returned to Claude.
+- If you agree to a test submission, it is sent to the form's own endpoint at `https://api.formclick.io/submit`, as a visitor's would be. It is saved in Formclick and may send a notification email.
+- If you add a webhook, Formclick sends each new submission to the address you give.
 - It has no scripts, hooks or background programs, and it collects no other data.
 - The connect skill edits files in your project when you ask for a form.
 
