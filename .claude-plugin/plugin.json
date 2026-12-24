@@ -1,0 +1,15 @@
+{
+  "name": "formclick-backend",
+  "displayName": "Formclick Backend",
+  "version": "1.0.0",
+  "description": "Give the HTML forms on your website a working backend. Submissions are saved in Formclick and emailed to you, with no server code.",
+  "author": { "name": "Formtoolify Infotech Solutions Pvt Ltd", "url": "https://www.formclick.io" },
+  "homepage": "https://www.formclick.io/html-forms",
+  "license": "MIT",
+  "keywords": ["form-backend", "html-forms", "contact-form", "static-site", "form-api", "webhooks"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.formclick.io/mcp",
+  "supportUrl": "https://www.formclick.io/contact",
+  "privacyPolicyUrl": "https://www.formclick.io/privacy",
+  "termsOfServiceUrl": "https://www.formclick.io/terms"
+}
